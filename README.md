@@ -107,8 +107,11 @@ forecasting use case in days rather than weeks?* See
 | Days 120–180 | **Scale:** standardise and automate | Evidence-based platform roadmap |
 
 **Proposed North Star:** how quickly can a team go from a data need to trusted
-data in production? A scorecard covers adoption, speed and experience, trust
-and efficiency. **No baselines or targets were set.**
+data in production? As a *portfolio refinement*, this becomes an operational
+metric: the **median elapsed time from an accepted data need to an available,
+governed, production-ready data product**, measured per work type and baselined
+before any target is set. Adoption, quality and governance compliance are read
+alongside it. **No baselines or targets were set.**
 
 **Three-year vision:** *preferred platform* (adoption, Golden Paths, developer
 experience) → *self-service platform* (automation, governance by design,
