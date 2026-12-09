@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">180-day roadmap</title>
+  <desc id="d">Proposed four-phase plan: Understand (days 0–30), Prioritise (30–60), Prove (60–120) and Scale (120–180), each with a deliverable.</desc>
+  <rect width="960" height="360" fill="#FFFFFF"/>
+  <text x="24" y="44" font-size="24" font-weight="700" fill="#10283B">Understand → Prioritise → Prove → Scale</text>
+  <text x="24" y="68" font-size="14" font-style="italic" fill="#10283B">Proposed 180-day approach. Not carried out.</text>
+
+  <g>
+    <polygon points="24,88 228,88 248,116 228,144 24,144" fill="#10283B"/>
+    <polygon points="252,88 456,88 476,116 456,144 252,144 272,116" fill="#10283B"/>
+    <polygon points="480,88 684,88 704,116 684,144 480,144 500,116" fill="#10283B"/>
+    <polygon points="708,88 916,88 936,116 916,144 708,144 728,116" fill="#10283B"/>
+  </g>
+  <g font-size="13" font-weight="700" letter-spacing="1" fill="#83CFD2">
+    <text x="40" y="109">1 · DAYS 0–30</text><text x="288" y="109">2 · DAYS 30–60</text>
+    <text x="516" y="109">3 · DAYS 60–120</text><text x="744" y="109">4 · DAYS 120–180</text>
+  </g>
+  <g font-size="18" font-weight="700" fill="#FFFFFF">
+    <text x="40" y="132">Understand</text><text x="288" y="132">Prioritise</text>
+    <text x="516" y="132">Prove</text><text x="744" y="132">Scale</text>
+  </g>
+
+  <g font-size="14" fill="#10283B">
+    <text x="40" y="176">• Map users and key journeys</text>
+    <text x="40" y="196">• Interview teams, including those</text>
+    <text x="52" y="214">working outside the platform</text>
+    <text x="40" y="234">• Establish baseline metrics</text>
+
+    <text x="288" y="176">• Turn friction and opportunities</text>
+    <text x="300" y="194">into a transparent backlog</text>
+    <text x="288" y="214">• Prioritise with RICE</text>
+
+    <text x="516" y="176">• Select 2–3 high-value</text>
+    <text x="528" y="194">improvements</text>
+    <text x="516" y="214">• Test with real teams and</text>
+    <text x="528" y="232">real retail use cases</text>
+
+    <text x="744" y="176">• Measure outcomes</text>
+    <text x="744" y="196">• Standardise what works</text>
+    <text x="744" y="216">• Automate repetitive work</text>
+    <text x="744" y="236">• Expand Golden Paths</text>
+  </g>
+
+  <g fill="#83CFD2" fill-opacity="0.22" stroke="#83CFD2" stroke-width="1.2">
+    <rect x="24" y="260" width="214" height="76" rx="8"/><rect x="252" y="260" width="214" height="76" rx="8"/>
+    <rect x="480" y="260" width="214" height="76" rx="8"/><rect x="708" y="260" width="228" height="76" rx="8"/>
+  </g>
+  <g font-size="13" font-weight="700" letter-spacing="1.2" fill="#10283B">
+    <text x="40" y="281">DELIVERABLE</text><text x="268" y="281">DELIVERABLE</text>
+    <text x="496" y="281">DELIVERABLE</text><text x="724" y="281">DELIVERABLE</text>
+  </g>
+  <g font-size="14" font-weight="700" fill="#10283B">
+    <text x="40" y="303">Journey map · user research</text><text x="40" y="321">· baseline scorecard</text>
+    <text x="268" y="303">Prioritised opportunity</text><text x="268" y="321">backlog</text>
+    <text x="496" y="303">2–3 validated pilots</text>
+    <text x="724" y="303">Evidence-based</text><text x="724" y="321">platform roadmap</text>
+  </g>
+</svg>
