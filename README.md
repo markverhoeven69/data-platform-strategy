@@ -159,3 +159,5 @@ inside and outside the platform and establish the baseline scorecard.
 anonymised. The original presentation is not published.
 
 Part of the [portfolio of Mark Verhoeven](https://github.com/markverhoeven69).
+
+[Portfolio overview](https://github.com/markverhoeven69/markverhoeven69) · [Next: 02 AI Job Agent →](https://github.com/markverhoeven69/ai-job-agent-case-study)
