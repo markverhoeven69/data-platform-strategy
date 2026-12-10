@@ -1,5 +1,7 @@
 # Data Platform Strategy & Adoption
 
+<img src="assets/cover.png" width="100%" alt="Case 01 cover: Data Platform Strategy & Adoption, from central platform to preferred platform. A governed platform where teams discover, build and publish through golden paths with escape hatches. Recruitment case, proposal.">
+
 ### From central platform to preferred platform
 
 **Portfolio case:** 01 of 5
